@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2nd Arab Forum for Tourism Statistics - Registration Form</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Tajawal:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container-fluid">
+        <h1 class="navbar-brand" data-translate="registrationForm">
+          Registration Form
+        </h1>
+        <div class="navbar-nav">
+          <div class="nav-item">
+            <a href="#" class="register-link" data-translate="registerNow"
+              >Register Now</a
+            >
+            <button id="languageToggle" class="btn btn-language">ع</button>
+            <button class="btn btn-home">
+              <i class="fas fa-home"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <img
+        src="./images/English.jpg"
+        alt="2nd Arab Forum for Tourism Statistics"
+        class="english active"
+      />
+      <img
+        src="./images/Arabic.jpg"
+        alt="المنتدى العربي الثاني لإحصاءات السياحة"
+        class="arabic"
+      />
+    </div>
+
+    <div class="container">
+      <div class="form-container">
+        <h2 class="mb-4" data-translate="speaker">Speaker</h2>
+        <form>
+          <div class="row mb-3">
+            <div class="col-md-4">
+              <label for="fullName" class="form-label" data-translate="fullName"
+                >Full Name</label
+              >
+              <input
+                type="text"
+                class="form-control"
+                id="fullName"
+                data-placeholder-en="Enter your full name"
+                data-placeholder-ar="أدخل اسمك الكامل"
+              />
+            </div>
+            <div class="col-md-4">
+              <label for="email" class="form-label" data-translate="email"
+                >Email</label
+              >
+              <input
+                type="email"
+                class="form-control"
+                id="email"
+                data-placeholder-en="Enter your email address"
+                data-placeholder-ar="أدخل عنوان بريدك الإلكتروني"
+              />
+            </div>
+            <div class="col-md-4">
+              <label
+                for="designation"
+                class="form-label"
+                data-translate="designation"
+                >Designation</label
+              >
+              <input
+                type="text"
+                class="form-control"
+                id="designation"
+                data-placeholder-en="Designation"
+                data-placeholder-ar="المسمى الوظيفي"
+              />
+            </div>
+          </div>
+          <div class="row mb-3">
+            <div class="col-md-4">
+              <label for="country" class="form-label" data-translate="country"
+                >Country</label
+              >
+              <select class="form-select" id="country">
+                <option selected data-translate="selectCountry">
+                  Select your country
+                </option>
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label
+                for="organization"
+                class="form-label"
+                data-translate="organization"
+                >Organization</label
+              >
+              <input
+                type="text"
+                class="form-control"
+                id="organization"
+                data-placeholder-en="Organization"
+                data-placeholder-ar="المنظمة"
+              />
+            </div>
+            <div class="col-md-4">
+              <label for="phone" class="form-label" data-translate="phone"
+                >Phone</label
+              >
+              <input
+                type="tel"
+                class="form-control"
+                id="phone"
+                data-placeholder-en="Phone"
+                data-placeholder-ar="الهاتف"
+              />
+            </div>
+          </div>
+          <div class="row mb-3">
+            <div class="col-md-4">
+              <label
+                for="nationality"
+                class="form-label"
+                data-translate="nationality"
+                >Nationality</label
+              >
+              <select class="form-select" id="nationality">
+                <option selected data-translate="selectNationality">
+                  Select your nationality
+                </option>
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label for="photo" class="form-label" data-translate="photo"
+                >Photo</label
+              >
+              <input
+                type="file"
+                class="form-control"
+                id="photo"
+                data-placeholder-en="Upload Personal Photo"
+                data-placeholder-ar="تحميل صورة شخصية"
+              />
+            </div>
+            <div class="col-md-4">
+              <label
+                for="paperTitle"
+                class="form-label"
+                data-translate="paperTitle"
+                >Paper Title</label
+              >
+              <input
+                type="text"
+                class="form-control"
+                id="paperTitle"
+                data-placeholder-en="Paper Title"
+                data-placeholder-ar="عنوان الورقة"
+              />
+            </div>
+          </div>
+          <div class="mb-3">
+            <label
+              for="presentation"
+              class="form-label"
+              data-translate="uploadPresentation"
+              >Upload Presentation</label
+            >
+            <input
+              type="file"
+              class="form-control"
+              id="presentation"
+              data-placeholder-en="Upload Presentation"
+              data-placeholder-ar="تحميل العرض التقديمي"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="abstract" class="form-label" data-translate="abstract"
+              >Abstract</label
+            >
+            <textarea
+              class="form-control"
+              id="abstract"
+              rows="4"
+              data-placeholder-en="Abstract here"
+              data-placeholder-ar="الملخص هنا"
+            ></textarea>
+          </div>
+          <div class="mb-3">
+            <label
+              for="bioSummary"
+              class="form-label"
+              data-translate="bioSummary"
+              >Bio Summary</label
+            >
+            <textarea
+              class="form-control"
+              id="bioSummary"
+              rows="4"
+              data-placeholder-en="Enter your summary"
+              data-placeholder-ar="أدخل ملخصك"
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="btn btn-submit"
+            data-translate="registerNow"
+          >
+            Register Now
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <footer class="footer mt-5">
+      <div
+        class="container d-flex justify-content-center align-items-center flex-column"
+      >
+        <div class="footer-links">
+          <a href="#" data-translate="aboutUs">About Us</a>
+          <a href="#" data-translate="visitOman">Visit Oman</a>
+          <a href="#" data-translate="visitSur">Visit Sur</a>
+          <a href="#" data-translate="royalOmanPolice">Royal Oman Police</a>
+          <a href="#" data-translate="omanEVisa">Oman eVisa</a>
+          <a href="#" data-translate="multimedia">Multimedia</a>
+          <a href="#" data-translate="news">News</a>
+          <a href="#" data-translate="publication">Publication</a>
+          <a href="#" data-translate="contactUs">Contact Us</a>
+        </div>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </footer>
+    <div class="copyright">
+      <h5>
+        <span class="gradient-text" data-translate="copyright"
+          >© All copy right reserved by NCSI</span
+        >
+      </h5>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/registration.js"></script>
+  </body>
+</html>
