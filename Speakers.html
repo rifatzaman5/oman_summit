@@ -43,69 +43,75 @@
                 <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" />
               </div>
               <div class="col-md-4">
-                <label for="email" class="form-label">Email</label>
-                <input type="email" class="form-control" id="email" placeholder="Enter your email address" />
-              </div>
-              <div class="col-md-4">
                 <label for="designation" class="form-label">Designation</label>
                 <input type="text" class="form-control" id="designation" placeholder="Designation" />
-              </div>
-            </div>
-            <div class="row mb-3">
-              <div class="col-md-4">
-                <label for="country" class="form-label">Country</label>
-                <select class="form-select" id="country">
-                  <option selected>Select your country</option>
-                </select>
               </div>
               <div class="col-md-4">
                 <label for="organization" class="form-label">Organization</label>
                 <input type="text" class="form-control" id="organization" placeholder="Organization" />
               </div>
+            </div>
+            <div class="row mb-3">
               <div class="col-md-4">
                 <label for="phone" class="form-label">Phone</label>
                 <input type="tel" class="form-control" id="phone" placeholder="Phone" />
               </div>
-            </div>
-            <div class="row mb-3">
+              <div class="col-md-4">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email address" />
+              </div>
               <div class="col-md-4">
                 <label for="nationality" class="form-label">Nationality</label>
                 <select class="form-select" id="nationality">
                   <option selected>Select your nationality</option>
                 </select>
               </div>
+            </div>
+            <div class="row mb-3">
               <div class="col-md-4">
-                <label for="photo" class="form-label">Photo</label>
-                <div class="custom-file">
-                  <input type="file" class="custom-file-input" id="photo" style="display: none;">
-                  <label class="form-control" for="photo">
-                    <span class="file-label">Choose File</span>
-                    <span class="file-name">No file chosen</span>
-                  </label>
+                <div class="mb-3">
+                  <label for="country" class="form-label">Country</label>
+                  <select class="form-select" id="country">
+                    <option selected>Select your country</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label for="photo" class="form-label">Photo</label>
+                  <div class="custom-file">
+                    <input type="file" class="custom-file-input" id="photo" style="display: none;">
+                    <label class="form-control" for="photo">
+                      <span class="file-label">Choose File</span>
+                      <span class="file-name">No file chosen</span>
+                    </label>
+                  </div>
                 </div>
               </div>
+              <div class="col-md-8">
+                <label for="bioSummary" class="form-label">Bio Summary</label>
+                <textarea class="form-control" id="bioSummary" rows="5" placeholder="Enter your summary"></textarea>
+              </div>
+            </div>
+            <div class="row mb-3">
               <div class="col-md-4">
-                <label for="paperTitle" class="form-label">Paper Title</label>
-                <input type="text" class="form-control" id="paperTitle" placeholder="Paper Title" />
+                <div class="mb-3">
+                  <label for="paperTitle" class="form-label">Paper Title</label>
+                  <input type="text" class="form-control" id="paperTitle" placeholder="Paper Title" />
+                </div>
+                <div class="mb-3">
+                  <label for="presentation" class="form-label">Upload Presentation</label>
+                  <div class="custom-file">
+                    <input type="file" class="custom-file-input" id="presentation" style="display: none;">
+                    <label class="form-control" for="presentation">
+                      <span class="file-label">Choose File</span>
+                      <span class="file-name">No file chosen</span>
+                    </label>
+                  </div>
+                </div>
               </div>
-            </div>
-            <div class="mb-3">
-              <label for="presentation" class="form-label">Upload Presentation</label>
-              <div class="custom-file">
-                <input type="file" class="custom-file-input" id="presentation" style="display: none;">
-                <label class="form-control" for="presentation">
-                  <span class="file-label">Choose File</span>
-                  <span class="file-name">No file chosen</span>
-                </label>
+              <div class="col-md-8">
+                <label for="abstract" class="form-label">Abstract</label>
+                <textarea class="form-control" id="abstract" rows="5" placeholder="Abstract here"></textarea>
               </div>
-            </div>
-            <div class="mb-3">
-              <label for="abstract" class="form-label">Abstract</label>
-              <textarea class="form-control" id="abstract" rows="4" placeholder="Abstract here"></textarea>
-            </div>
-            <div class="mb-3">
-              <label for="bioSummary" class="form-label">Bio Summary</label>
-              <textarea class="form-control" id="bioSummary" rows="4" placeholder="Enter your summary"></textarea>
             </div>
             <button type="submit" class="btn btn-submit">Register Now</button>
           </form>
